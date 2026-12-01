@@ -1,1 +1,1 @@
-# proyecto-sistemas-informacion-avanzada
+# proyecto-sistemas-informacion-avanzada-grupal
