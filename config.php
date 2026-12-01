@@ -4,8 +4,8 @@ const IVA = 0.15;
 function iva($sub) { return round($sub * IVA, 2); }
 const TIENDA = 'AgroCampo';
 
-const ADMIN_USER = 'admin';
-const ADMIN_PASS = 'agro2026';
+const ADMIN_USER = ' ';
+const ADMIN_PASS = ' ';
 
 $pdo = new PDO('mysql:host=localhost;dbname=agroventas;charset=utf8mb4', 'root', '', [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
